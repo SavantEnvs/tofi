@@ -1,0 +1,12 @@
+anchor = top
+width = 50%
+hidden-character = "*"
+text-color = #FFFFFFAA
+prompt-padding = 10
+margin-top = 5%
+outline-width = 2
+include = other
+matching-algorithm = fuzzy
+font-features = "smcp"
+hint-font = false
+scale = true

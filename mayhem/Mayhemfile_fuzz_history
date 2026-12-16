@@ -1,0 +1,10 @@
+project: savantenvs/tofi
+target: fuzz_history
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_history/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_history
+    libfuzzer: true
+    timeout: 5

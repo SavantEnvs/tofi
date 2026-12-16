@@ -1,0 +1,10 @@
+project: savantenvs/tofi
+target: fuzz_drun_print
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_drun_print/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_drun_print
+    libfuzzer: true
+    timeout: 5

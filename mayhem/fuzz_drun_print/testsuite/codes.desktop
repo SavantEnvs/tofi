@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Firefox
+Name[de]=Feuerfuchs
+Icon=firefox
+Exec=firefox %i --class %c --file %k %u %%

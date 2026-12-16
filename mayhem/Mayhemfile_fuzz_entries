@@ -1,0 +1,10 @@
+project: savantenvs/tofi
+target: fuzz_entries
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_entries/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_entries
+    libfuzzer: true
+    timeout: 5

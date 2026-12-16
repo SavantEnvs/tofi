@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Firefox
+Name[de]=Feuerfuchs
+Keywords=web;browser;
+Exec=firefox %u
+OnlyShowIn=GNOME;KDE;
+NotShowIn=XFCE;
